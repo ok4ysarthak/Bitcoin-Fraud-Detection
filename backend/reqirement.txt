@@ -1,0 +1,12 @@
+requests
+pandas
+scikit-learn
+joblib
+numpy
+requests
+pandas
+scikit-learn
+joblib
+numpy
+Flask
+Flask-Cors

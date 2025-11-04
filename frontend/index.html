@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-R">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeTrust - Bitcoin Analysis Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>₿</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DeTrust Protocol <span>₿</span></h1>
+            <p class="tagline">Bitcoin Wallet Reputation & Transaction Risk Analysis</p>
+        </header>
+        
+        <div class="live-feed-container data-section">
+            <h2>
+                <span class="live-dot"></span>
+                Live Transaction Feed
+            </h2>
+            <p class="feed-tagline">Showing latest transactions processed by the DeTrust Oracle</p>
+            <div id="liveFeedBody" class="live-feed-body">
+                </div>
+        </div>
+
+        <div class="data-section">
+            <h2>Wallet Reputation Database</h2>
+            <p class="feed-tagline">Browse all wallets scored by the oracle.</p>
+            <div class="search-box">
+                <input type="text" id="walletSearchInput" placeholder="Search for a specific wallet address...">
+                <button id="walletSearchButton">Search</button>
+            </div>
+            <div id="walletTableContainer" class="table-container">
+                <table id="walletTable">
+                    <thead>
+                        <tr>
+                            <th>Wallet Address</th>
+                            <th>Wallet Score (1-10)</th>
+                            <th>Total Txs</th>
+                            <th>Illicit Txs</th>
+                            <th>Illicit Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody id="walletTableBody">
+                        </tbody>
+                </table>
+            </div>
+            <div class="pagination-controls" id="walletPagination">
+                </div>
+        </div>
+
+        <div class="data-section">
+            <h2>Transaction Risk Log</h2>
+            <p class="feed-tagline">Browse all transactions processed by the oracle.</p>
+            <div class="search-box">
+                <input type="text" id="txSearchInput" placeholder="Search for a specific transaction hash...">
+                <button id="txSearchButton">Search</button>
+            </div>
+            <div id="txTableContainer" class="table-container">
+                <table id="txTable">
+                    <thead>
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>Wallet ID</th>
+                            <th>Risk Class</th>
+                            <th>Risk Score</th>
+                        </tr>
+                    </thead>
+                    <tbody id="txTableBody">
+                        </tbody>
+                </table>
+            </div>
+            <div class="pagination-controls" id="txPagination">
+                </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2023 DeTrust Protocol. Powered by ML & Bitcoin Blockchain Data.</p>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
